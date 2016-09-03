@@ -103,3 +103,6 @@ Jedes Dokument kann zu einem Modellelement zugeordnet werden das sich in der Mod
 		`<IfcDocumentInformation ref="i91651"/>`  
 	`</RelatingDocument>`  
 `</IfcRelAssociatesDocument>`  
+
+Find here a sample file:  
+https://github.com/CAFM-Connect/CAFM-Connect/tree/master/DocumentContainer
