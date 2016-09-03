@@ -66,7 +66,13 @@ Every file which is based on the "CAFM-Connect" specification is a native IFC fi
 
 In case of conflicts between the specification explained on this page and  the officical IFC specification the IFC specification wins.
  
-The following figure explaines the structure of a CAFM-Connect file. It shows the code blocks contained in the files.
+In CAFM-Connect there are two type of files:
+
+* Catalogue file: This file contains the units, classifications and property sets of CAFM-Connect
+* Data file: This file contains the content of the catalogue file (embedded catalogue) and the data itself
+
+The following figure explaines the structure of a CAFM-Connect file. It shows the code blocks contained in the files. A CAFM-Connect file can be created easily by inserting the data in the template of the catalogue file. Please see the detailed explanation of the [File Structure].
+
 
 ![](https://github.com/CAFM-Connect/CAFM-Connect/wiki/images/file_structure.png)
 
