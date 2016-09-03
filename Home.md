@@ -70,12 +70,18 @@ The following figure explaines the structure of a CAFM-Connect file. It shows th
 
 ![](https://github.com/CAFM-Connect/CAFM-Connect/wiki/images/file_structure.png)
 
-We have setup a viewer for the content of the catalogue file here: 
+We have setup a viewer for the content of the catalogue file here:  
 http://katalog.cafm-connect.org/Viewer.aspx
 
 The valid catalogue file can be downloaded here: 
 http://katalog.cafm-connect.org/CC-Katalog/CAFM-ConnectFacilitiesViewTemplate.ifcxml
 
-The history of the catalogue is saved here: https://github.com/CAFM-Connect/CAFM-Connect-Catalogue
+The history of the catalogue is saved here:  
+https://github.com/CAFM-Connect/CAFM-Connect-Catalogue
 
-Samples of the data file can be viewed here: https://github.com/CAFM-Connect/CAFM-Connect/tree/master/Samples
+Samples of the data file can be viewed here:  
+https://github.com/CAFM-Connect/CAFM-Connect/tree/master/Samples
+
+A free editor to read and write files can be found here:  
+http://www.cafmring.de/cafm-connect/downloads  
+(Please put in your eMail and click "zum Download" to get access to the CAFM-Connect-Editor)
