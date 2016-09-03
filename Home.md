@@ -32,4 +32,4 @@ Bei Widersprüchen zwischen der Spezifikation auf dieser Seite und der IFC-Spezi
  
 Die folgende Grafik visualisiert den Aufbau der Datei und zeigt die einzelnen enthaltenen Code-Blöcke. Durch Klick auf die einzelnen Grafikelemente gelangen Sie zur Spezifikation der einzelnen Code-Blöcke.
 
-![](https://github.com/CAFM-Connect/CAFM-Connect/wiki/images/Dateiaufbau.png)
+![](https://github.com/CAFM-Connect/CAFM-Connect/wiki/images/file-structure.png)
