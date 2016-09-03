@@ -73,30 +73,30 @@ Das Element UnitsInContext definiert die Maßeinheiten. Für jedes Feld dass ein
  
 ##Katalog Raumnutzungsarten
 
-`<IfcClassification id="cc1_2" Name="Katalog Raumnutzungsarten" Source="CAFM-Connect-Katalog-Ausschuss" Description="CAFMConnectCatalogueOfSpaceTypes" Edition="1.06" EditionDate="2014-12-09T06:23:37"/>
-`<IfcRelAssociatesClassification id="cc1_3" GlobalId="0n3u9_QbH6sOh2u3lcO2Xo">`
-`    <RelatedObjects>`
-`        <IfcProject xsi:nil="true" ref="i100"/>`
-`    </RelatedObjects>`
-`    <RelatingClassification>`
-`        <IfcClassification xsi:nil="true" ref="cc1_2"/>`
-`    </RelatingClassification>`
-`</IfcRelAssociatesClassification>`
-`<IfcClassificationReference id="cc1_DIN277" Identification="DIN277" Name="IfcDIN277" Description="DIN 277-2 (2005-02) Flächensystematik nach DIN 277-2 (Ausgabe Februar 2005) Grundflächen und Rauminhalte von Bauwerken im Hochbau - Gliederung der Netto-Grundfläche" Sort="0">`
-`   <ReferencedSource>`
-`      <IfcClassification xsi:nil="true" ref="cc1_2"/>`
-`   </ReferencedSource>`
-`</IfcClassificationReference>`
-`<IfcClassificationReference id="cc1_DIN277_NF1" Identification="DIN277_NF1" Name="NF 1 Wohnen und Aufenthalt" Description="Wohnräume" Sort="1">`
-`   <ReferencedSource>`
-`      <IfcClassification xsi:nil="true" ref="cc1_DIN277"/>`
-`   </ReferencedSource>`
-`</IfcClassificationReference>`
-`<IfcClassificationReference id="cc1_11" Identification="DIN277_1.1" Name="1.1 Wohnräume" Description="Wohnräume" Sort="11">`
-`   <ReferencedSource>`
-`      <IfcClassification xsi:nil="true" ref="cc1_DIN277_NF1"/>`
-`   </ReferencedSource>`
+`<IfcClassification id="cc1_2" Name="Katalog Raumnutzungsarten" Source="CAFM-Connect-Katalog-Ausschuss" Description="CAFMConnectCatalogueOfSpaceTypes" Edition="1.06" EditionDate="2014-12-09T06:23:37"/>`  
+`<IfcRelAssociatesClassification id="cc1_3" GlobalId="0n3u9_QbH6sOh2u3lcO2Xo">`  
+`    <RelatedObjects>`  
+`        <IfcProject xsi:nil="true" ref="i100"/>`  
+`    </RelatedObjects>`  
+`    <RelatingClassification>`  
+`        <IfcClassification xsi:nil="true" ref="cc1_2"/>`  
+`    </RelatingClassification>`  
+`</IfcRelAssociatesClassification>`  
+`<IfcClassificationReference id="cc1_DIN277" Identification="DIN277" Name="IfcDIN277" Description="DIN 277-2 (2005-02) Flächensystematik nach DIN 277-2 (Ausgabe Februar 2005) Grundflächen und Rauminhalte von Bauwerken im Hochbau - Gliederung der Netto-Grundfläche" Sort="0">`  
+`   <ReferencedSource>`  
+`      <IfcClassification xsi:nil="true" ref="cc1_2"/>`  
+`   </ReferencedSource>`  
 `</IfcClassificationReference>`  
+`<IfcClassificationReference id="cc1_DIN277_NF1" Identification="DIN277_NF1" Name="NF 1 Wohnen und Aufenthalt" Description="Wohnräume" Sort="1">`  
+`   <ReferencedSource>`  
+`      <IfcClassification xsi:nil="true" ref="cc1_DIN277"/>`  
+`   </ReferencedSource>`  
+`</IfcClassificationReference>`  
+`<IfcClassificationReference id="cc1_11" Identification="DIN277_1.1" Name="1.1 Wohnräume" Description="Wohnräume" Sort="11">`  
+`   <ReferencedSource>`  
+`      <IfcClassification xsi:nil="true" ref="cc1_DIN277_NF1"/>`  
+`   </ReferencedSource>`  
+`</IfcClassificationReference>`   
 
 Der Katalog der Raumnutzungsarten deklariert die verfügbaren Nutzungsarten eines Raums angelehnt an die DIN 277-2 vor. Ein Raum darf ausschließlich zu einer in diesem Katalog deklarierten Nutzungsart zugeordnet werden. Die Definition eigenen Nutzungsarten verletzt die Kompatibilität der CAFM-Connect Datei. Der Katalog der Raumnutzungsarten wird vom Katalog-Ausschuss geführt.
  
@@ -117,14 +117,13 @@ Der Katalog der Raumnutzungsarten deklariert die verfügbaren Nutzungsarten eine
 |Description|Beschreibung des Knotens||yes|
 |Sort|Feld zu Angabe der Reihenfolge der Knoten für Sortierungen||yes|
 |ReferencedSource|Verbindung des Knotens mit der IfcClassificationReference des obersten Knotens über das Subelement ReferencedSource||yes|
-|IfcClassificationReference (2)|Über das Element IfcClassificationReference werden dann Unterelemente des Katalogs zu dem jeweils übergeordneten Knoten verbunden. Die zweite Ebene des Katalogs enthält die Zwischengruppierung des Raumnutzungsarten in Nutzfläche (NF1-NF7), Technische Fläche (TF8) und Verkehrsfläche (VF9)	 Ja
+|IfcClassificationReference (2)|Über das Element IfcClassificationReference werden dann Unterelemente des Katalogs zu dem jeweils übergeordneten Knoten verbunden. Die zweite Ebene des Katalogs enthält die Zwischengruppierung des Raumnutzungsarten in Nutzfläche (NF1-NF7), Technische Fläche (TF8) und Verkehrsfläche (VF9)||yes|
 |id|Interne XML-id||yes|
 |Identification|Systemname des Knotens. Alle Rechte zur Verwendung des Begriffs "DIN 277" verbleiben beim DIN e.V., Berlin||yes|
 |Name|Name des Knotens (Zwischengruppen der Raumnutzungsarten||yes|
 |Description|Beschreibung des Knotens (Zwischengruppen der Raumnutzungsarten||yes|
 |Sort|Feld zu Angabe der Reihenfolge der Knoten für Sortierungen||yes|
-|ReferencedSource||yes|
-Verbindung des Knotens der zweiten Ebene mit der IfcClassificationReference der ersten Ebene über das Subelement ReferencedSource||yes|
+|ReferencedSource|Verbindung des Knotens der zweiten Ebene mit der IfcClassificationReference der ersten Ebene über das Subelement ReferencedSource||yes|
 |IfcClassificationReference (3)|Über das Element IfcClassificationReference der dritten Ebene werden dann die konkrekten Raumnutzungsarten deklariert die am Raum zugeordnet werden können.||yes|
 |id|Interne XML-id||yes|
 |Identification|Systemname des Knotens. Alle Rechte zur Verwendung des Begriffs "DIN 277" verbleiben beim DIN e.V., Berlin||yes|
