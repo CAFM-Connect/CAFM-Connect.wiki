@@ -13,29 +13,29 @@ Die Datei beginnt immer der Deklaration und der Angabe des Zeichensatzes UTF-8.
 Mit dem Tag "ifcXML" wird die XML-Datei geöffnet. Zuerst erfolgt die Angabe der enthaltenen Namespaces und deren Spezifikation.
  
 ##Header
-`<header>`
-  `<name>Musterdatei</name>`
-  `<time_stamp>2015-08-20T13:00:07.0120798+02:00</time_stamp>`
-  `<organization>CAFM Ring BRANCHENVERBAND e.V.</organization>`
-  `<author>Max Mustermann</author>`
-  `<authorization>file created with .NET API etask.ifc</authorization>  `
-  `<originating_system>.NET API etask.ifc</originating_system>`
-  `<preprocessor_version>.NET API etask.ifc</preprocessor_version>`
-  `<documentation>http://www.cafm-connect.org</documentation>`
+`<header>`  
+  `<name>Musterdatei</name>`  
+  `<time_stamp>2015-08-20T13:00:07.0120798+02:00</time_stamp>`  
+  `<organization>CAFM Ring BRANCHENVERBAND e.V.</organization>`  
+  `<author>Max Mustermann</author>`  
+  `<authorization>file created with .NET API etask.ifc</authorization>`  
+  `<originating_system>.NET API etask.ifc</originating_system>`  
+  `<preprocessor_version>.NET API etask.ifc</preprocessor_version>`  
+  `<documentation>http://www.cafm-connect.org</documentation>`  
 `</header>`  
 
 Der Header enthält Metadaten die für die Interpretation der Datei notwendig sind. Fax alle Angaben sind Pflichtangaben in jeder IFC-Datei.
  
-| Element/Attribut | Inhalt                             | max. Zeichen  |Muss gefüllt sein?|
-| ---------------- | ---------------------------------- | ------------- | ---------------- |
-|name              |Name der Datei ohne die Dateiendung	| 255	        | Ja               |
-|time_stamp        |Zeitangabe des Erstellungs-/Speicherdatums im Format ISO 8601	|25	|Ja|
-|organization      |Name der Organisation die die Datei erstellt hat|	255|	Ja|
-|author|Name der Person die die Datei erstellt hat|255|	Ja|
-|authorization|Name der Person die die Datei validiert und freigegeben hat|255	|Ja|
-|originating_system|Name der Softwareapplikation aus der die die Datei erstellt wurde, inkl. Versionsangabe.	|255|	Ja|
-|preprocessor_version|Name des IFC-Toolkits mit dem die Softwareapplikation die Datei erstellt hat, inkl. Versionsangabe|	255|	Nein |
-|documentation|Verweis auf die URL http://www.cafm-connect.org|	255	|Ja|
+| Element/attribute  | content                                                       | max. length|required?|
+| ------------------ | ------------------------------------------------------------- | -----------| --------|
+|name                |Name der Datei ohne die Dateiendung                            | 255        | yes     |
+|time_stamp          |Zeitangabe des Erstellungs-/Speicherdatums im Format ISO 8601  | 25         | yes     |
+|organization        |Name der Organisation die die Datei erstellt hat               | 255        | yes     |
+|author              |Name der Person die die Datei erstellt hat                     | 255        | yes     |
+|authorization       |Name der Person die die Datei validiert und freigegeben hat    | 255        | yes     |
+|originating_system  |Name der Softwareapplikation aus der die die Datei erstellt wurde, inkl. Versionsangabe.	                             | 255        | yes     |
+|preprocessor_version|Name des IFC-Toolkits mit dem die Softwareapplikation die Datei erstellt hat, inkl. Versionsangabe|	255|	no |
+|documentation|Verweis auf die URL http://www.cafm-connect.org|	255	|yes|
  
 ##IfcProject
 
