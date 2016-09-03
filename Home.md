@@ -20,16 +20,15 @@
 
 # 4. How is a CAFM-Connect file structured?
 
-Eine Datei auf Basis der Spezifikation "CAFM-Connect" ist immer einer Datei auf Basis des IFC-Dateiformats.
-IFC stellt zwei Dateiformate bereit: STEP oder XML.
-Eine CAFM-Connect-Datei nutzt immer die XML-Version.
+Every file which is based on the "CAFM-Connect" specification is a native IFC file. In IFC there are two different file formats: STEP and IfcXML. A CAFM-Connect file is an file in the format IfcXML.
  
-IFC-Dateiendung	ifcxml
-IFC-Version	4
-IFC-Referenzdokumentation	http://www.buildingsmart-tech.org/ifc/IFC4/Add1/html
-IFC-Schema (xsd)	http://www.buildingsmart-tech.org/ifcXML/IFC4/Add1/IFC4_ADD1.xsd
-Bei Widersprüchen zwischen der Spezifikation auf dieser Seite und der IFC-Spezifikation gilt immer die IFC-Spezifikation.
- 
-Die folgende Grafik visualisiert den Aufbau der Datei und zeigt die einzelnen enthaltenen Code-Blöcke. Durch Klick auf die einzelnen Grafikelemente gelangen Sie zur Spezifikation der einzelnen Code-Blöcke.
+* Filename extension: *.ifcxml
+* IFC version: IFC4 (final)
+* IFC specification: http://www.buildingsmart-tech.org/ifc/IFC4/final/html
+* IFC scheme file (xsd): http://www.buildingsmart-tech.org/ifcXML/IFC4/Add1/IFC4_ADD1.xsd
 
-![](https://github.com/CAFM-Connect/CAFM-Connect/wiki/images/file-structure.png)
+In case of conflicts between the specification explained on this page and  the officical IFC specification the IFC specification wins.
+ 
+The following figure explaines the structure of a CAFM-Connect file. It shows the contained code blocks in the files.
+
+![](https://github.com/CAFM-Connect/CAFM-Connect/wiki/images/file_structure.png)
