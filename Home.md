@@ -13,15 +13,15 @@
 
 # 1. What Is CAFM-Connect?
 
-CAFM-Connect is a standard to exchange data of facilities based on IFC4. CAFM-Connect is an initiative of the CAFM-Ring in Germany (http://www.cafmring.de) and is available to all stakeholders as open interface for BIM in facilities management. With CAFM-Connect is is possible to securely exchange data of buildings between compatible software systems without any individual agreenment. 
+CAFM-Connect is a standard to exchange data of facilities based on IFC4. CAFM-Connect is an initiative of the CAFM-Ring in Germany (http://www.cafmring.de) and is available to all stakeholders as an open interface for BIM in facilities management. With CAFM-Connect is is possible to securely exchange data of buildings between compatible software systems without any individual agreement. 
 
 # 2. What Is CAFM-Connect For?
 
-The planning and construction phase for real estate is today dominated by the ever shorter time available for planning and erection. At the same time, there is an increasing number of people involved in the planning and construction process who have to be coordinated. 
+Today, the planning and construction phase for real estate is dominated by the ever shorter time available for planning and erection. At the same time, there is an increasing number of people involved in the planning and construction process who have to be coordinated. 
 
-This is where BIM can help. Everyone involved works together on a common 3D building date model. Changes that occur during the process are synchronised automatically. In addition, BIM is regarded as a process support system with which the companies involved in a building project can electronically concatenate their processes.
+This is where BIM can help. Everyone involved works together on a common 3D building data model. Changes that occur during the process are synchronised automatically. In addition, BIM is regarded as a process support system with which the companies involved in a building project can electronically concatenate their processes.
 
-In Germany, a number of building projects are already being realised with the help of the BIM process. Initiatives such as buildingSMART e.V.. provide valuable assistance here.
+In Germany, a number of building projects are already being realised with the help of the BIM process. Initiatives such as buildingSMART e.V. provide valuable assistance here.
 
 ## BIM in the operation of properties
 After a building has been built, it often changes owner once or several times. At the same time, the question arises as to the advantages offered by BIM in the management of existing properties. 
@@ -40,7 +40,7 @@ The companies involved in both the construction and operational phase of propert
 
 # 3. Which Problem Does CAFM-Connect Solve?
 
-With CAFM-Connect the data of buildings can be easily exchanged in an open and worlwide standardized data format.
+With CAFM-Connect the data of buildings can be easily exchanged in an open and worldwide standardized data format.
 
 ##Use of BIM in the operational phase
 The introduction of BIM processes in property management naturally leads to an initial expenditure by all involved that has to be recouped quickly for this model to establish itself. The benefit comes from saving working time for recurrent processes such as:
