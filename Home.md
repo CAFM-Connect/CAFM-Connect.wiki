@@ -40,7 +40,7 @@ The companies involved in both the construction and operational phase of propert
 
 # 3. Which Problem Does CAFM-Connect Solve?
 
-CAFM-Connect helps at this point. With CAFM-Connect the data of buildings can be easily exchanged in an open and worlwide standardized data format.
+With CAFM-Connect the data of buildings can be easily exchanged in an open and worlwide standardized data format.
 
 ##Use of BIM in the operational phase
 The introduction of BIM processes in property management naturally leads to an initial expenditure by all involved that has to be recouped quickly for this model to establish itself. The benefit comes from saving working time for recurrent processes such as:
