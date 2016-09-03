@@ -69,3 +69,13 @@ In case of conflicts between the specification explained on this page and  the o
 The following figure explaines the structure of a CAFM-Connect file. It shows the code blocks contained in the files.
 
 ![](https://github.com/CAFM-Connect/CAFM-Connect/wiki/images/file_structure.png)
+
+We have setup a viewer for the content of the catalogue file here: 
+http://katalog.cafm-connect.org/Viewer.aspx
+
+The valid catalogue file can be downloaded here: 
+http://katalog.cafm-connect.org/CC-Katalog/CAFM-ConnectFacilitiesViewTemplate.ifcxml
+
+The history of the catalogue is saved here: https://github.com/CAFM-Connect/CAFM-Connect-Catalogue
+
+Samples of the data file can be viewed here: https://github.com/CAFM-Connect/CAFM-Connect/tree/master/Samples
