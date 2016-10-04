@@ -1,6 +1,6 @@
 #Container format to transport files contained in an ifczip-file
 
-An IFC file can be sved in a compressd format accourding to the specification. The file extension is then *.ifczip. The following file symbol was defined from buildingSMART for an ifczip file:  
+An IFC file can be saved in a compressd format according to the specification. The file extension is then *.ifczip. The following file symbol was defined from buildingSMART for an ifczip file:  
 
 ![](https://raw.githubusercontent.com/wiki/CAFM-Connect/CAFM-Connect/images/ifczip.png)
 
