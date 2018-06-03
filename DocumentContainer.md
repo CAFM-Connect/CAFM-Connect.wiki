@@ -1,4 +1,4 @@
-#Container format to transport files contained in an ifczip-file
+# Container format to transport files contained in an ifczip-file
 
 An IFC file can be saved in a compressd format according to the specification. The file extension is then *.ifczip. The following file symbol was defined from buildingSMART for an ifczip file:  
 
@@ -17,56 +17,56 @@ The specification contains the following principles:
 
 According to this rule, it is allowed to embed additional other files in an ifczip file. Therefore, an ifczip file can be a container, which can transport many additional files in itself.
 
-Ein solcher Container könnte eine Reihe von Vorteilen bieten, wie z.B.
+Such a container could offer a number of advantages, such as
 
-1. Transport von Fotodokumentationen
-2. Transport von Anlagendokumentationen
-3. Transport von Genehmigungen und Bescheiden
-4. Transport von Betriebsunterlagen wie z.B. Prüf- und Wartungsberichten
+1. transport of photo documentations
+2. transport of plant documentation
+3. transport of permits and notifications
+4. transport of operating documents, e.g. test and maintenance reports
 
-Im BIM-Kontext macht eine solcher Transport insbesonders dann Sinn, wenn die Dokumente einen Bezug zum Bauwerk aufweisen.
+In the BIM context, such a transport is particularly useful if the documents have a reference to the structure.
 
-Um nun einen absprachelosen Datenaustausch realisieren zu können, sollte jedes transportiere Dokument in einem strukturierten, elektronischen Inhaltsverzeichnis registriert sein. So kann der Empänger des Containers zuerst das Inhaltsverzeichnis lesen und dann die Dateien selektieren und entnehmen.
+In order to be able to exchange data without consultation, each transported document should be registered in a structured, electronic table of contents. The recipient of the container can first read the table of contents and then select and remove the files.
 
-Dazu sind für Sender und Empfänger einer solchen Containerdatei zwei Dinge vorzugeben:
+For this purpose, two things must be specified for the sender and receiver of such a container file:
 
-1. Syntax des Inhaltsverzeichnisses
-2. Vorgaben für die semantische Kennzeichnung der Dokumente
+1. syntax of the table of contents
+2. specifications for the semantic identification of documents
 
-Da die aktuell geltende Spezifikation des ifczip-Formats genau eine Modelldatei im Root-Ordner der ifczip-Datei vorsieht, bietet es sich an, das Inhaltsverzeichnis und den Katalog der Dokumententypen in dieser Modelldatei zu speichern.
+Since the current specification of the ifczip format provides exactly one model file in the root folder of the ifczip file, it makes sense to save the table of contents and the catalogue of document types in this model file.
 
-Hierzu bietet das IFC-Datenmodell (basierend auf IFC4) die Entität IfcDocumentInformation. Für jede Datei die in dem Container transportiert wird wird ein Element vom Typ IfcDocumentInformation geschrieben. 
+For this purpose, the IFC data model (based on IFC4) provides the entity IfcDocumentInformation. For each file transported in the container, an element of type IfcDocumentInformation is written. 
 
-Die Dokumentation dieses Datenelements kann hier eingesehen werden:  
+The documentation of this data element can be viewed here:  
 http://www.buildingsmart-tech.org/ifc/IFC4/Add1/html/link/ifcdocumentinformation.htm
 
-Die Attribute jedes Dokuments werden wie folgt befüllt:
+The attributes of each document are filled as follows:
 
-##Attribute von Ifc Documentinformation
-|Name des Attributs     |Beschreibung                              | Musterwert                |
+## Attribute of Ifc Documentinformation
+|attribut name     |Desciption                              | sample value                |
 |-----------------------|------------------------------------------|---------------------------|
-|id	                | Fortlaufende IFC-id, nur eindeutig innerhalb einer IFC-Datei | i91652|
-|Identification         | Dokumentennummer                         |4711                       |
-|Name                   | Kurzbeschreibung des Dateiinhalts        |Baugenehmigung LMS         |
-|Description            | Langbeschreibung des Dateiinhalts        |Baugenehmigung Lise-Meitner-Str. 99, 10589 Berlin vom 15.12.1992|
-|Location               | Dateiname mit vollständigen Pfad, relativ gesehen vom Speicherort dieser IFCXML-Datei|	documents\051123_56_xx_GH_4711_Baugenehmigung_Mustergebäude.pdf|
-|Purpose	        | Freie Bezeichnung für den Zweck der Datei, z.B. eine Kurzbezeichnung für den Datenaustauschprozess und den Bezug zum ExchangeRequiremtn in der Planung- Bau oder Betriebsphase; ggfs. auch das GEFMA-Kennzeichen für die Lebenzyklusphase	||
-|Scope                  | Freie Bezeichnung für den Geltungsbereich der Datei, falls die Datei nicht direkt einem Modellelement zugeordnet wurde	||
-|ElectronicFormat       | Mime-Typ der Datei|	application/pdf|
-|ValidFrom              | Datum an dem der Inhalt der Datei gültig wird	|1992-12-15|
+|id	                | Continuous IFC-id, only unique within an IFC file | i91652|
+|Identification         | document number                         |4711                       |
+|Name                   | Short description of the file content        |Baugenehmigung LMS         |
+|Description            | Long description of the file content        |Baugenehmigung Lise-Meitner-Str. 99, 10589 Berlin vom 15.12.1992|
+|Location               | File name with full path, relatively seen from the location of this ifcXML file|	documents\051123_56_xx_GH_4711_Baugenehmigung_Mustergebäude.pdf|
+|Purpose	        | Free designation for the purpose of the file, e.g. a short description for the data exchange process and the reference to ExchangeRequiremtn in the planning, construction or operating phase; if necessary also the GEFMA indicator for the life cycle phase.	||
+|Scope                  | Free name for the scope of the file, if the file was not directly assigned to a model element	||
+|ElectronicFormat       | Mime type of file|	application/pdf|
+|ValidFrom              | Date on which the content of the file becomes valid	|1992-12-15|
 |ValidUntil             | Datum an dem der Inhalt der Datei ungültig wird	|2049-12-31|
-|Confidentiality        | Einstufung der Vertraulichkeit des Inhalts der Datei|public: Das Dokument ist öffentlich frei verfügbar; restricted: Das Dokument ist nur geschützt verfügbar; confidential: Der Inhalt des Dokuments ist vertraulich, eine Weitergabe an eine Dritte Persion ist nur mit Zustimmung des Dateieigners erlaubt; userdefined; notdefined: Die Vertraulichkeit des Dokuments ist unbestimmt|
-|Status                 | Bearbeitungsstatus der Datei|draft: Das Dokument befindet sich im Entwurfsstatus; finaldraft: Das Dokument befindet sich im Status der finalen Abstimmung/Freigabe; final: Das Dokument ist zur Nutzung freigegeben;  revision: Das Dokument ist archiviert; notdefined: Der Status ist unbestimmt|  
+|Confidentiality        | Classification of the confidentiality of the content of the file|public: The document is publicly freely available; restricted: The document is only protected; confidential: The content of the document is confidential, disclosure to a third party persion is only permitted with the consent of the file owner; userdefined; notdefined: The confidentiality of the document is indefinite.|
+|Status                 | Bearbeitungsstatus der Datei|Processing status of the file|  
 
-Jedes Dokument kann zusätzlich mit Angaben zum Eigentümer und Bearbeiter versehen werde, falls diese Angaben verfügbar sind und an dem Empfänger transportiert werden sollen.
+Each document can also contain information about the owner and processor, if this information is available and is to be transported to the recipient.
 
-Jedes Dokument kann zu dem Dokumententypenkatalog gemäß GEFMA 198 (CAFMConnectCatalogueOfDocumentTypes) zugeordnet werden der sich in der Modelldatei befindet. 
+Each document can be assigned to the document type catalog according to GEFMA 198 (CAFMConnectCatalogueOfDocumentTypes) in the model file. 
 
-Jedes Dokument kann zu einem Modellelement zugeordnet werden das sich in der Modelldatei befindet. Das kann ein Gebäude, ein Raum oder auch ein technisches Objekt (wie z.B. ein Aufzug) sein.
+Each document can be assigned to a model element in the model file. This can be a building, a room or a technical object (such as an elevator).
 
-##Beispiele / Muster
+## Samples
 
-###Beispiel eines Eintrags im Inhaltsverzeichnis des ifczip-Containers:
+### Example of an entry in the table of contents of the ifczip container:
 
 `<IfcDocumentInformation id="i91651" Identification="4711" Name="Baugenehmigung LMS" Description="Baugenehmigung Lise-Meitner-Str.877, 10589 Berlin vom 15.12.1992" Location="documents\051123_56_xx_GH_4711_Baugenehmigung_Mustergebäude.pdf" Purpose="" Scope="" ElectronicFormat="application/pdf" ValidFrom="1992-12-15" ValidUntil="2049-12-31" Confidentiality="restricted" Status="final">`  
 	`<DocumentOwner>`  
@@ -81,7 +81,7 @@ Jedes Dokument kann zu einem Modellelement zugeordnet werden das sich in der Mod
 `</IfcDocumentInformation>`  
 
  
-###Zuordnung des Dokuments zum Dokumententypenkatalog (GEFMA 198)
+### Assignment of the document to the document type catalog (GEFMA 198)
 
 
 `<IfcExternalReferenceRelationship>`  
@@ -92,7 +92,7 @@ Jedes Dokument kann zu einem Modellelement zugeordnet werden das sich in der Mod
 `</IfcExternalReferenceRelationship>`  
 
 
-###Zuordnung des Dokuments zum Modell
+### Assignment of the document to the model element
 
 
 `<IfcRelAssociatesDocument>`  
