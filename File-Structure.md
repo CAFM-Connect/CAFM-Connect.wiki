@@ -5,12 +5,13 @@ This specification is based on this file: [reference file CAFM-Connect.ifcxml](h
 ## Deklaration
 `<?xml version="1.0" encoding="utf-8"?>`  
 
-Die Datei beginnt immer der Deklaration und der Angabe des Zeichensatzes UTF-8.
+The file always starts with the declaration and the specification of the character set UTF-8.
  
 ## Namespace
 `<ifcXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ifc="http://www.buildingsmart-tech.org/ifcXML/IFC4/final" id="ifcXML4" xsi:schemaLocation="http://www.buildingsmart-tech.org/ifcXML/IFC4/final http://www.buildingsmart-tech.org/ifcXML/IFC4/final/ifcXML4.xsd" xmlns="http://www.buildingsmart-tech.org/ifcXML/IFC4/final">`  
 
-Mit dem Tag "ifcXML" wird die XML-Datei geöffnet. Zuerst erfolgt die Angabe der enthaltenen Namespaces und deren Spezifikation.
+The XML file is opened with the tag "ifcXML". First, the namespaces and their specifications are specified.
+
  
 ##Header
 `<header>`  
@@ -24,7 +25,7 @@ Mit dem Tag "ifcXML" wird die XML-Datei geöffnet. Zuerst erfolgt die Angabe der
   `<documentation>http://www.cafm-connect.org</documentation>`  
 `</header>`  
 
-Der Header enthält Metadaten die für die Interpretation der Datei notwendig sind. Fax alle Angaben sind Pflichtangaben in jeder IFC-Datei.
+The header contains metadata necessary for the interpretation of the file. Fax all details are mandatory in every IFC file.
  
 | Element/attribute  | content                                                       | max. length|required?|
 | ------------------ | ------------------------------------------------------------- | -----------| --------|
@@ -44,15 +45,15 @@ Das Element IfcProject bildet die Basis der IFC - Datei. Das Element kommt genau
  
 | Element/attribute  | content                                                       | max. length|required?|
 | ------------------ | ------------------------------------------------------------- | -----------| --------|
-|id                  | Die "id"-Werte innerhalb einer IfcXML-Datei bilden das datentechnische Gerüst der Datei. Über die "id"-Werte werden die Referenzen innerhalb der Datei gebildet. Die Elemente werden so miteinander verbunden und bilden damit die Grundlage um Dateninhalten mit Beziehungen auszutauschen. Die "id"-Werte sind Felder vom Typ CHARACTER. Auch bei der Verwendung von Zahlen werden die "id"-Werte als CHARACTER betrachtet. WICHTIG: Die "id"-Werte sind nur innerhalb der IfcXML-Datei eindeutig. Die Werte können sind bei jeder Erzeugung der Datei ändern und können neue Werte annahmen. Die "id"-Werte sind sind für die eineindeutige Identifikation des Elemente einer Datei nutzlos und sollen daher nie in externen Systemen gespeichert werden.||yes|
-|GlobalId            | Die "GlobalId" des Projekts kennzeichnet die Projektdatei eindeutig. Das Feld enthält eine IfcGuid. Die Verwendung eines UniqueIdentifiers in einem anderen Format als Ifc ist nicht zulässig. Die Dokumentation von IFC enhält eine Reihe von Muster-Codes die zeigen wie eine IfcGuid in andere Formate verlustfrei umgewandelt werden kann.||yes|
-|Name                | Kurzbezeichnung des Projekts |50 |yes|
-|LongName            | Name des Projekts |50|yes|
-|Description         | Beschreibung des Projekts|1000|yes|
+|id                  | The "id" values within an IfcXML file form the data framework of the file. The "id" values are used to form the references within the file. The elements are connected to each other and thus form the basis for exchanging data content with relationships. The "id" values are fields of type CHARACTER. The "id" values are also considered CHARACTERs when numbers are used. IMPORTANT: The "id" values are only unique within the IfcXML file. The values can change each time the file is created and can assume new values. The "id" values are useless for the unique identification of the elements of a file and should therefore never be stored in external systems.||yes|
+|GlobalId            | The "GlobalId" of the project uniquely identifies the project file. The field contains an IfcGuid. The use of a unique identifier in a format other than Ifc is not permitted. The documentation of IFC contains a series of sample codes showing how an IfcGuid can be converted into other formats without loss.||yes|
+|Name                | Short name of the project |50 |yes|
+|LongName            | Name of the project |50|yes|
+|Description         | Description of the project|1000|yes|
  
  
-##Units / Einheiten
-Das Element UnitsInContext definiert die Maßeinheiten. Für jedes Feld dass eine Maßeinheit nutzt muss diese Maßeinheit einmal vorab in dem Element UnitsInContext deklariert werden. Das vg. Element beinhaltet die Deklaration aller Maßeinheiten die im CAFM-Connect-Katalog vorkommen. Dies ermöglicht den sicheren und interpretationsfreien Austausch von Zahlenwerten mit Einheiten. Es ist so beispielsweise sichergestellt, dass der Wert für die Leistungsangabe einer Pumpe korrekt übertragen wird und nicht aus Unwissenheit über die Einheit eine Leistung von 1000 W auf der Empfängerseite als 1000 kW interpretiert werden. 
+## Units
+The UnitsInContext element defines the units of measurement. For each field that uses a unit of measurement, this unit of measurement must be declared once in the UnitsInContext element. The vg. element contains the declaration of all units of measurement which occur in the CAFM Connect catalogue. This enables the safe and interpretation-free exchange of numerical values with units. This ensures, for example, that the value for the power rating of a pump is transmitted correctly and that a power of 1000 W on the receiver side is not interpreted as 1000 kW out of ignorance of the unit. 
  
 | Systemname of ifc unit     | Description (de)       | Measure unit(de)                          |
 | -------------------------- | ---------------------- | ------------------------------------------|
@@ -71,7 +72,7 @@ Das Element UnitsInContext definiert die Maßeinheiten. Für jedes Feld dass ein
 |pressureunit                | Druck                  | Pascal (Pa)                               |
 |soundpowerlevelunit         | Schalldruckpegel       | Dezibel (dB)                              |
  
-##Katalog Raumnutzungsarten
+## Catalogue of space usage types
 
 `<IfcClassification id="cc1_2" Name="Katalog Raumnutzungsarten" Source="CAFM-Connect-Katalog-Ausschuss" Description="CAFMConnectCatalogueOfSpaceTypes" Edition="1.06" EditionDate="2014-12-09T06:23:37"/>`  
 `<IfcRelAssociatesClassification id="cc1_3" GlobalId="0n3u9_QbH6sOh2u3lcO2Xo">`  
@@ -98,36 +99,36 @@ Das Element UnitsInContext definiert die Maßeinheiten. Für jedes Feld dass ein
 `   </ReferencedSource>`  
 `</IfcClassificationReference>`   
 
-Der Katalog der Raumnutzungsarten deklariert die verfügbaren Nutzungsarten eines Raums angelehnt an die DIN 277-2 vor. Ein Raum darf ausschließlich zu einer in diesem Katalog deklarierten Nutzungsart zugeordnet werden. Die Definition eigenen Nutzungsarten verletzt die Kompatibilität der CAFM-Connect Datei. Der Katalog der Raumnutzungsarten wird vom Katalog-Ausschuss geführt.
+The catalogue of room usage types declares the available usage types of a room based on DIN 277-2. A room may only be assigned to a usage type declared in this catalog. The definition of own usage types violates the compatibility of the CAFM-Connect file. The catalogue of types of room use is kept by the catalogue committee. 
  
 | Element/attribute  | content                                                       | max. length|required?|
 | ------------------ | ------------------------------------------------------------- | -----------| --------|
-|IfcClassification   | Mit dem Element IfcClassification wird der Katalog im Format IFC definiert.||yes|
-|id                  | Interne XML-id||yes|
-|Name                | Name des Katalogs||yes|
-|Source              | Autoren des Katalogs (immer:" CAFM-Connect-Katalog-Ausschuss")||yes|
-|Description         | Beschreibung des Kataloginhalts||yes|
-|Edition             | Version des Katalogs||yes|
-|EditionDate         | Versionsdatum des Katalogs im Format ISO 8601||yes|
-|IfcRelAssociatesClassification|Verbindung des Katalogs mit dem IfcProject über die beiden Subelemente RelatedObjects und RelatingClassification||yes|
-|IfcClassificationReference (1)|Über das Element IfcClassificationReference wird der oberste Knoten des hierarchischen Katalogs festgelegt und beschrieben||yes|
-|id                  |Interne XML-id||yes|
-|Identification      |Systemname des Knotens. Alle Rechte zur Verwendung des Begriffs "DIN 277" verbleiben beim DIN e.V., Berlin||yes|
+|IfcClassification   | The IfcClassification element defines the classification in IFC format.||yes|
+|id                  | Internal XML-id||yes|
+|Name                | Name of the classification ||yes|
+|Source              | Authors of the classification ||yes|
+|Description         | Description of the classification content||yes|
+|Edition             | Revistion number of the classification ||yes|
+|EditionDate         | Version date of the classification in ISO 8601 format||yes|
+|IfcRelAssociatesClassification|Relation of the catalog with the IfcProject via the two sub-elements RelatedObjects and RelatingClassification||yes|
+|IfcClassificationReference (1)|The IfcClassificationReference element is used to define and describe the top node of the hierarchical catalog||yes|
+|id                  |Internal XML-id||yes|
+|Identification      |System name of the node. All rights to use the term "DIN 277" remain with DIN e.V., Berlin.||yes|
 |Name|Name des Knotens||yes|
-|Description|Beschreibung des Knotens||yes|
-|Sort|Feld zu Angabe der Reihenfolge der Knoten für Sortierungen||yes|
-|ReferencedSource|Verbindung des Knotens mit der IfcClassificationReference des obersten Knotens über das Subelement ReferencedSource||yes|
-|IfcClassificationReference (2)|Über das Element IfcClassificationReference werden dann Unterelemente des Katalogs zu dem jeweils übergeordneten Knoten verbunden. Die zweite Ebene des Katalogs enthält die Zwischengruppierung des Raumnutzungsarten in Nutzfläche (NF1-NF7), Technische Fläche (TF8) und Verkehrsfläche (VF9)||yes|
-|id|Interne XML-id||yes|
-|Identification|Systemname des Knotens. Alle Rechte zur Verwendung des Begriffs "DIN 277" verbleiben beim DIN e.V., Berlin||yes|
-|Name|Name des Knotens (Zwischengruppen der Raumnutzungsarten||yes|
-|Description|Beschreibung des Knotens (Zwischengruppen der Raumnutzungsarten||yes|
-|Sort|Feld zu Angabe der Reihenfolge der Knoten für Sortierungen||yes|
-|ReferencedSource|Verbindung des Knotens der zweiten Ebene mit der IfcClassificationReference der ersten Ebene über das Subelement ReferencedSource||yes|
-|IfcClassificationReference (3)|Über das Element IfcClassificationReference der dritten Ebene werden dann die konkrekten Raumnutzungsarten deklariert die am Raum zugeordnet werden können.||yes|
-|id|Interne XML-id||yes|
-|Identification|Systemname des Knotens. Alle Rechte zur Verwendung des Begriffs "DIN 277" verbleiben beim DIN e.V., Berlin||yes|
-|Name|Name des Knotens (Raumnutzungsarten)||yes|
-|Description|Beschreibung des Knotens (Raumnutzungsarten)||yes|
-|Sort|Feld zu Angabe der Reihenfolge der Knoten für Sortierungen||yes|
-|ReferencedSource|Verbindung des Knotens der dritten Ebene mit der IfcClassificationReference der zweiten Ebene über das Subelement ReferencedSource||yes|
+|Description|Description of the node||yes|
+|Sort|Field for specifying the sequence of nodes for sorts||yes|
+|ReferencedSource|Connection of the node with the IfcClassificationReference of the topmost node using the sub-element ReferencedSource||yes|
+|IfcClassificationReference (2)|Sub-elements of the catalog are then linked to the higher-level node using the IfcClassificationReference element. The second level of the catalog contains the intermediate grouping of the room usage types in usable space (NF1-NF7), technical space (TF8) and traffic space (VF9).||yes|
+|id|Internal XML-id||yes|
+|Identification|System name of the node||yes|
+|Name|Name of the node (sub groups of room usage types)||yes|
+|Description|Description of the node (sub groups of room usage types)||yes|
+|Sort|Field for specifying the sequence of nodes for sorts||yes|
+|ReferencedSource|Connection of the second level node with the IfcClassificationReference of the first level using the sub-element ReferencedSource||yes|
+|IfcClassificationReference (3)|The concrete room usage types that can be assigned to the room are then declared using the IfcClassificationReference element on the third level.||yes|
+|id|Internal XML-id||yes|
+|Identification|System name of the node||yes|
+|Name|Name of the node||yes|
+|Description|Description of the node||yes|
+|Sort|Field for specifying the sequence of nodes for sorts||yes|
+|ReferencedSource|Connection of the thierd level node with the IfcClassificationReference of the first level using the sub-element ReferencedSource||yes|
