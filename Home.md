@@ -13,7 +13,7 @@
 
 # 1. What Is CAFM-Connect?
 
-CAFM-Connect is a standard to exchange data of facilities based on IFC4. CAFM-Connect is an initiative of the CAFM-Ring in Germany (http://www.cafmring.de) and is available to all stakeholders as an open interface for BIM in facilities management. With CAFM-Connect is is possible to securely exchange data of buildings between compatible software systems without any individual agreement. 
+CAFM-Connect is a standard to exchange data of facilities based on IFC4. CAFM-Connect is an initiative of the CAFM-Ring in Germany (http://www.cafmring.de) and is available to all stakeholders as an open interface for BIM in facilities management. With CAFM-Connect it is possible to securely exchange data of buildings between compatible software systems without any individual agreement. 
 
 # 2. What Is CAFM-Connect For?
 
@@ -77,7 +77,7 @@ The following figure explaines the structure of a CAFM-Connect file. It shows th
 ![](https://github.com/CAFM-Connect/CAFM-Connect/wiki/images/file_structure.png)
 
 We have setup a viewer for the content of the catalogue file here:  
-http://katalog.cafm-connect.org/Viewer.aspx
+https://www.cafm-connect.org/bim-profile/
 
 The valid catalogue file can be downloaded here: 
 http://katalog.cafm-connect.org/CC-Katalog/CAFM-ConnectFacilitiesViewTemplate.ifcxml
@@ -89,5 +89,5 @@ Samples of the data file can be viewed here:
 https://github.com/CAFM-Connect/CAFM-Connect/tree/master/Samples
 
 A free editor to read and write files can be found here:  
-http://www.cafmring.de/cafm-connect/downloads  
-(Please put in your eMail and click "zum Download" to get access to the CAFM-Connect-Editor)
+https://www.cafm-connect.org/editor  
+(Please put in your name and eMail and click "Download Editor" to get access to the CAFM-Connect-Editor)
