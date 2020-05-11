@@ -1,7 +1,6 @@
 # Specification of a CAFM-Connect file
 
-This specification is based on this file: [reference file CAFM-Connect.ifcxml](https://github.com/CAFM-Connect/CAFM-Connect/blob/master/Reference/Reference%20file%20CAFM-Connect.ifcxml).
- 
+
 ## Deklaration
 `<?xml version="1.0" encoding="utf-8"?>`  
 
